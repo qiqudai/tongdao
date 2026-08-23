@@ -1,0 +1,5 @@
+ALTER TABLE product_channel_route_version
+  VALIDATE CONSTRAINT product_channel_route_source_required;
+
+ALTER TABLE payment_order
+  VALIDATE CONSTRAINT payment_order_channel_account_snapshot_consistency;

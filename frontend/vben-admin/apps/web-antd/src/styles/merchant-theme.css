@@ -1,0 +1,143 @@
+.merchant-app-shell--active {
+  --merchant-bg: #070707;
+  --merchant-card: #1b1c22;
+  --merchant-border: #26272f;
+  --merchant-primary: #5d87ff;
+  --merchant-text: #e5eaf3;
+  --merchant-secondary: #a3a6ad;
+
+  min-height: 100vh;
+  color: var(--merchant-text);
+  background: var(--merchant-bg);
+}
+
+.merchant-app-shell--active .ant-layout,
+.merchant-app-shell--active .ant-layout-content,
+.merchant-app-shell--active .ant-layout-sider,
+.merchant-app-shell--active .ant-layout-header {
+  background: var(--merchant-bg);
+}
+
+.merchant-app-shell--active .ant-card {
+  color: var(--merchant-text);
+  background: var(--merchant-card);
+  border: 1px solid var(--merchant-border);
+  border-radius: 16px;
+}
+
+.merchant-app-shell--active .ant-card-head,
+.merchant-app-shell--active .ant-card-body {
+  color: var(--merchant-text);
+  border-color: var(--merchant-border);
+}
+
+.merchant-app-shell--active .ant-card-head-title,
+.merchant-app-shell--active .ant-form-item-label > label,
+.merchant-app-shell--active .ant-table-thead > tr > th {
+  color: var(--merchant-secondary);
+}
+
+.merchant-app-shell--active .ant-table,
+.merchant-app-shell--active .ant-table-container,
+.merchant-app-shell--active .ant-table-tbody > tr > td,
+.merchant-app-shell--active .ant-table-thead > tr > th {
+  color: var(--merchant-text);
+  background: var(--merchant-card);
+  border-color: var(--merchant-border);
+}
+
+.merchant-app-shell--active .ant-table-thead > tr > th {
+  background: #161618;
+}
+
+.merchant-app-shell--active .ant-table-tbody > tr:hover > td {
+  background: #22232b;
+}
+
+.merchant-app-shell--active .ant-input,
+.merchant-app-shell--active .ant-input-number,
+.merchant-app-shell--active .ant-picker,
+.merchant-app-shell--active .ant-select-selector,
+.merchant-app-shell--active .ant-input-affix-wrapper {
+  color: var(--merchant-text);
+  background: #202126;
+  border-color: #30323c;
+}
+
+.merchant-app-shell--active .ant-input::placeholder,
+.merchant-app-shell--active .ant-picker-input > input::placeholder {
+  color: #777b88;
+}
+
+.merchant-app-shell--active .ant-btn-primary {
+  background: var(--merchant-primary);
+  border-color: var(--merchant-primary);
+}
+
+.merchant-app-shell--active .ant-pagination,
+.merchant-app-shell--active .ant-pagination-item a,
+.merchant-app-shell--active .ant-pagination-item-link,
+.merchant-app-shell--active .ant-statistic-content,
+.merchant-app-shell--active .ant-statistic-title,
+.merchant-app-shell--active .ant-descriptions-item-label,
+.merchant-app-shell--active .ant-descriptions-item-content {
+  color: var(--merchant-text);
+}
+
+.merchant-app-shell--active .ant-alert {
+  color: var(--merchant-text);
+  background: #1b1c22;
+  border-color: var(--merchant-border);
+}
+
+.merchant-app-shell--active .merchant-payin-page {
+  min-height: calc(100vh - 96px);
+  padding: 0 24px 28px;
+}
+
+.merchant-app-shell--active .merchant-payin-page__heading {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 0 0 18px;
+}
+
+.merchant-app-shell--active .merchant-payin-page__heading h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 32px;
+  color: var(--merchant-text);
+}
+
+.merchant-app-shell--active .merchant-payin-page__heading p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--merchant-secondary);
+}
+
+.merchant-app-shell--active .merchant-payin-filter {
+  padding: 16px 20px 4px;
+  margin-bottom: 16px;
+  background: var(--merchant-card);
+  border: 1px solid var(--merchant-border);
+  border-radius: 16px;
+}
+
+.merchant-app-shell--active .merchant-payin-table-card {
+  overflow: hidden;
+}
+
+.merchant-app-shell--active .merchant-amount-positive {
+  font-weight: 600;
+  color: #67c23a;
+}
+
+.merchant-app-shell--active .merchant-danger-progress .ant-progress-bg {
+  background: #f56c6c;
+}
+
+.merchant-app-shell--active .merchant-muted {
+  color: var(--merchant-secondary);
+}

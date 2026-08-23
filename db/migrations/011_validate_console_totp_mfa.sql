@@ -1,0 +1,1 @@
+ALTER TABLE console_user VALIDATE CONSTRAINT console_user_totp_material_check;

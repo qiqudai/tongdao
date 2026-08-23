@@ -1,0 +1,64 @@
+{
+  "name": "@vben/web-antd",
+  "version": "5.7.0",
+  "homepage": "https://vben.pro",
+  "bugs": "https://github.com/vbenjs/vue-vben-admin/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vbenjs/vue-vben-admin.git",
+    "directory": "apps/web-antd"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "vben",
+    "email": "ann.vben@gmail.com",
+    "url": "https://github.com/anncwb"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "pnpm vite build --mode production",
+    "build:agent": "pnpm vite build --mode agent",
+    "build:channel": "pnpm vite build --mode channel",
+    "build:merchant": "pnpm vite build --mode merchant",
+    "build:analyze": "pnpm vite build --mode analyze",
+    "dev": "pnpm vite --mode development",
+    "dev:agent": "pnpm vite --mode agent",
+    "dev:channel": "pnpm vite --mode channel",
+    "dev:merchant": "pnpm vite --mode merchant",
+    "preview": "vite preview",
+    "test:merchant": "pnpm --dir ../.. exec vitest run apps/web-antd/src --config vitest.config.ts",
+    "typecheck": "vue-tsc --noEmit --skipLibCheck",
+    "typecheck:agent": "vue-tsc --noEmit --skipLibCheck",
+    "typecheck:channel": "vue-tsc --noEmit --skipLibCheck",
+    "typecheck:merchant": "vue-tsc --noEmit --skipLibCheck"
+  },
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "dependencies": {
+    "@vben/access": "workspace:*",
+    "@vben/common-ui": "workspace:*",
+    "@vben/constants": "workspace:*",
+    "@vben/hooks": "workspace:*",
+    "@vben/icons": "workspace:*",
+    "@vben/layouts": "workspace:*",
+    "@vben/locales": "workspace:*",
+    "@vben/plugins": "workspace:*",
+    "@vben/preferences": "workspace:*",
+    "@vben/request": "workspace:*",
+    "@vben/stores": "workspace:*",
+    "@vben/styles": "workspace:*",
+    "@vben/types": "workspace:*",
+    "@vben/utils": "workspace:*",
+    "@vueuse/core": "catalog:",
+    "@vueuse/integrations": "catalog:",
+    "ant-design-vue": "catalog:",
+    "dayjs": "catalog:",
+    "pinia": "catalog:",
+    "vue": "catalog:",
+    "vue-router": "catalog:"
+  },
+  "devDependencies": {
+    "@vue/test-utils": "catalog:"
+  }
+}
